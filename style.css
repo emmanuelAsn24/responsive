@@ -1,0 +1,96 @@
+/* ===== RESET ===== */
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: Arial, sans-serif; line-height: 1.6; background: #fafafa; }
+
+/* ===== HEADER FIXE ===== */
+#entete-site {
+  position: fixed;
+  top: 0; left: 0; width: 100%;
+  background: #222;
+  color: #fff;
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 15px 30px;
+  z-index: 1000;
+}
+.logo-site { font-size: 1.5em; font-weight: bold; }
+.menu-principal ul { list-style: none; display: flex; }
+.menu-principal ul li { margin-left: 20px; }
+.menu-principal ul li a { text-decoration: none; color: #fff; transition: 0.3s; }
+.menu-principal ul li a:hover { color: #f39c12; }
+
+/* ===== BANNIÈRE ===== */
+#banniere {
+  height: 90vh;
+  background: linear-gradient(to right, #f39c12, #e67e22);
+  display: flex; flex-direction: column; justify-content: center; align-items: center;
+  text-align: center; color: #fff; padding: 20px;
+  margin-top: 60px; /* pour compenser le header fixe */
+}
+#banniere h1 { font-size: 2.5em; margin-bottom: 15px; }
+#banniere .accent { color: #222; }
+#banniere p { font-size: 1.2em; margin-bottom: 20px; }
+.btn-action {
+  background: #222; color: #fff; padding: 12px 20px; border-radius: 5px;
+  text-decoration: none; transition: 0.3s;
+}
+.btn-action:hover { background: #fff; color: #222; }
+
+/* ===== PRODUITS ===== */
+#articles { padding: 60px 20px; text-align: center; }
+#articles h2 { margin-bottom: 30px; }
+.grille-articles {
+  display: grid; grid-template-columns: repeat(4, 1fr); gap: 20px;
+}
+.bloc-article {
+  background: #fff; padding: 15px; border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.bloc-article img { width: 100%; border-radius: 5px; margin-bottom: 10px; }
+.btn-achat {
+  margin-top: 10px; padding: 10px 15px;
+  background: #f39c12; color: #fff; border: none; border-radius: 5px;
+  cursor: pointer; transition: 0.3s;
+}
+.btn-achat:hover { background: #e67e22; }
+
+/* ===== À PROPOS ===== */
+#apropos {
+  padding: 50px 20px; text-align: center; background: #fff;
+}
+#apropos h2 { margin-bottom: 15px; }
+
+/* ===== TEMOIGNAGES ===== */
+#temoignages { padding: 50px 20px; background: #f4f4f4; text-align: center; }
+.grille-temoignages { display: flex; gap: 20px; flex-wrap: wrap; justify-content: center; }
+.bloc-temoignage {
+  background: #fff; padding: 20px; border-radius: 8px; box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  width: 250px;
+}
+.bloc-temoignage p { font-style: italic; }
+
+/* ===== NEWSLETTER ===== */
+#newsletter { padding: 50px 20px; text-align: center; }
+#newsletter form { display: flex; justify-content: center; gap: 10px; flex-wrap: wrap; }
+#newsletter input {
+  padding: 10px; border: 1px solid #ccc; border-radius: 5px; width: 250px;
+}
+#newsletter button {
+  padding: 10px 15px; border: none; background: #f39c12; color: #fff; border-radius: 5px;
+  cursor: pointer; transition: 0.3s;
+}
+#newsletter button:hover { background: #e67e22; }
+
+/* ===== FOOTER ===== */
+#pied-site { background: #222; color: #fff; text-align: center; padding: 30px 20px; }
+#pied-site .infos-contact { margin-bottom: 15px; }
+#pied-site .liens-footer a { color: #f39c12; text-decoration: none; margin: 0 5px; }
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 1024px) {
+  .grille-articles { grid-template-columns: repeat(2, 1fr); }
+}
+@media (max-width: 600px) {
+  .menu-principal ul { flex-direction: column; margin-top: 10px; }
+  .grille-articles { grid-template-columns: 1fr; }
+  .grille-temoignages { flex-direction: column; align-items: center; }
+}
